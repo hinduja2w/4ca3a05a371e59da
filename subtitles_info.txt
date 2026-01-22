@@ -1,0 +1,18 @@
+# Subtitles for To.Your.Eternity.S01E20.1080p.WEB-DL.ENG-JAP.x265.ESubs-PikaHD
+
+Language: eng
+Title: Subtitle 4
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/f19f126e240d3864_eng_3.ass
+Filename: f19f126e240d3864_eng_3.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: Subtitle 5
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/aabd98243696069a_eng_4.ass
+Filename: aabd98243696069a_eng_4.ass
+
+--------------------------------------------------------------------------------
+
